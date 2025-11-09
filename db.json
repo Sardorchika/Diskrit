@@ -1,0 +1,18 @@
+{
+	"maruza": [
+	  { "title": "Lesson 1", "desc": "Asosiy grammatik qoidalar", "img": "https://via.placeholder.com/150", "link": "files/lesson1.pdf" },
+	  { "title": "Lesson 2", "desc": "So'zlashuv mashqlari", "img": "https://via.placeholder.com/150", "link": "files/lesson2.pdf" }
+	],
+	"amaliy": [
+	  { "title": "Exercise 1", "desc": "Grammar practice", "img": "https://via.placeholder.com/150", "link": "files/ex1.pdf" }
+	],
+	"taqdimot": [],
+	"kitob": [],
+	"materials": [
+	  { "id": "maruza", "icon": "📖", "title": "Ma'ruza mashg'ulotlari", "desc": "Tilshunoslik asoslari va dars materiallari." },
+	  { "id": "amaliy", "icon": "✏️", "title": "Amaliy mashg'ulotlar", "desc": "Ingliz grammatikasi uchun interaktiv topshiriqlar." },
+	  { "id": "taqdimot", "icon": "📝", "title": "Taqdimotlar", "desc": "PowerPoint taqdimotlari." },
+	  { "id": "kitob", "icon": "📚", "title": "Qo'llanma va kitoblar", "desc": "Ingliz tili qo‘llanmalari va kitoblar." }
+	]
+ }
+ 

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel — Dilnoza Qodirova</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body { font-family:'Poppins',sans-serif; background:#f3f6fb; margin:0; }
+    header { background:#4facfe; color:#fff; text-align:center; padding:20px; font-size:22px; }
+    .container { width:90%; max-width:800px; margin:30px auto; background:#fff; padding:25px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.1); }
+    h2 { color:#333; }
+    label { display:block; margin-top:15px; font-weight:500; }
+    input, textarea, select {
+      width:100%; padding:10px; border-radius:8px; border:1px solid #ccc; margin-top:5px; font-family:'Poppins';
+    }
+    button {
+      margin-top:20px; padding:10px 20px; background:#4facfe; color:#fff; border:none;
+      border-radius:8px; cursor:pointer; font-weight:600; transition:0.3s;
+    }
+    button:hover { background:#38f9d7; }
+    .output { margin-top:20px; background:#f6f8fa; padding:15px; border-radius:10px; font-size:14px; }
+  </style>
+</head>
+<body>
+
+<header>🛠️ Admin Panel</header>
+
+<div class="container">
+	<h2>📁 Yangi material qo‘shish</h2>
+	<label>Bo‘lim tanlang:</label>
+	<select id="sectionSelect">
+	  <option value="maruzalar">Ma’ruza</option>
+	  <option value="amaliylar">Amaliy</option>
+	  <option value="taqdimotlar">Taqdimot</option>
+	  <option value="kitoblar">Qo‘llanma / kitob</option>
+	</select>
+ 
+	<label>Sarlavha:</label>
+	<input type="text" id="fileTitle" placeholder="Masalan: Beginner 2">
+ 
+	<label>Tavsif:</label>
+	<textarea id="fileDesc" rows="2" placeholder="Masalan: Yangi darajadagi PDF darslik."></textarea>
+ 
+	<label>Rasm tanlash:</label>
+	<input type="file" id="fileImg" accept="image/*">
+ 
+	<label>Fayl tanlash:</label>
+	<input type="file" id="fileLink" accept=".pdf,.doc,.ppt,.zip">
+ 
+	<button id="saveBtn">Saqlash</button>
+ 
+	<div class="output" id="output"></div>
+ </div>
+ 
+
+<div class="container">
+  <h2>📰 Yangilik qo‘shish</h2>
+  <label>Sarlavha:</label>
+  <input type="text" id="newsTitle" placeholder="Masalan: Yangi kurs boshlandi">
+
+  <label>Sana:</label>
+  <input type="date" id="newsDate">
+
+  <label>Matn:</label>
+  <textarea id="newsText" rows="3"></textarea>
+
+  <button id="addNewsBtn">Yangilikni qo‘shish</button>
+
+  <div class="output" id="newsOutput"></div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
